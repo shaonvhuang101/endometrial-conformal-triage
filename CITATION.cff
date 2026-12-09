@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or the released results, please cite the associated article."
+title: "Conformal prediction and selective risk control for histology-based molecular triage of endometrial carcinoma: code and results"
+version: "2.0.0"
+date-released: "2026-12-03"
+abstract: >-
+  Code, trained multiple-instance-learning weights, model predictions and numerical results for an
+  empirical evaluation of split-conformal prediction sets and selection with guaranteed risk for
+  four-class molecular subtyping of endometrial carcinoma from H&E whole-slide images
+  (TCGA-UCEC development cohort, CPTAC-UCEC external cohort), with a second task on
+  microsatellite instability in colorectal cancer.
+authors:
+  - family-names: Su
+    given-names: Yanhong
+  - family-names: Chen
+    given-names: Lihua
+  - family-names: Xu
+    given-names: Minhua
+  - family-names: Yang
+    given-names: Qiongling
+  - family-names: Liu
+    given-names: Jingyi
+  - family-names: Huang
+    given-names: Shaonv
+  - family-names: Hong
+    given-names: Caixia
+license: MIT
+repository-code: "https://github.com/shaonvhuang101/endometrial-conformal-triage"
+keywords:
+  - computational pathology
+  - conformal prediction
+  - selective classification
+  - foundation models
+  - multiple-instance learning
+  - endometrial carcinoma

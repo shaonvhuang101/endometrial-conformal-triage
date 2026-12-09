@@ -1,0 +1,38 @@
+name: ec-wsi
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  # imaging / WSI
+  - openslide
+  - openslide-python
+  - libtiff
+  - pixman=0.40   # avoids known openslide tiling artifacts
+  # scientific stack
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - scikit-image
+  - h5py
+  - pillow
+  - opencv
+  - matplotlib
+  - seaborn
+  - tqdm
+  - pyyaml
+  # deep learning (CUDA 12.x for L40S)
+  - pytorch>=2.2
+  - torchvision
+  - pytorch-cuda=12.1
+  - pip:
+      - timm>=1.0.0          # backbone definition for UNI
+      - transformers>=4.40   # Owkin Phikon (open pathology FM, no gating)
+      - huggingface_hub      # pull FM weights
+      - einops
+      - wsidicom             # read DICOM whole-slide images (CPTAC external cohort)
+      - idc-index            # download CPTAC-UCEC WSI from NCI Imaging Data Commons
+      - requests

@@ -1,0 +1,152 @@
+{
+  "encoder": "resnet50",
+  "task": "CRC-MSI",
+  "n": 543,
+  "msi_high": 85,
+  "auroc": 0.7396352427433855,
+  "balanced_acc": 0.6517852555869509,
+  "conformal_alpha0.10": {
+    "coverage": 1.0,
+    "mean_set_size": 2.0,
+    "auto_classify_rate": 0.0,
+    "auto_classify_accuracy": NaN,
+    "defer_rate": 1.0
+  },
+  "accuracy_coverage_curve": [
+    {
+      "coverage": 1.0,
+      "mean_set_size": 2.0,
+      "auto_classify_rate": 0.0,
+      "auto_classify_accuracy": NaN,
+      "defer_rate": 1.0,
+      "alpha": 0.01,
+      "qhat": 1.0
+    },
+    {
+      "coverage": 1.0,
+      "mean_set_size": 2.0,
+      "auto_classify_rate": 0.0,
+      "auto_classify_accuracy": NaN,
+      "defer_rate": 1.0,
+      "alpha": 0.030714285714285715,
+      "qhat": 1.0
+    },
+    {
+      "coverage": 1.0,
+      "mean_set_size": 2.0,
+      "auto_classify_rate": 0.0,
+      "auto_classify_accuracy": NaN,
+      "defer_rate": 1.0,
+      "alpha": 0.05142857142857143,
+      "qhat": 1.0
+    },
+    {
+      "coverage": 1.0,
+      "mean_set_size": 2.0,
+      "auto_classify_rate": 0.0,
+      "auto_classify_accuracy": NaN,
+      "defer_rate": 1.0,
+      "alpha": 0.07214285714285713,
+      "qhat": 1.0
+    },
+    {
+      "coverage": 1.0,
+      "mean_set_size": 2.0,
+      "auto_classify_rate": 0.0,
+      "auto_classify_accuracy": NaN,
+      "defer_rate": 1.0,
+      "alpha": 0.09285714285714285,
+      "qhat": 1.0
+    },
+    {
+      "coverage": 1.0,
+      "mean_set_size": 2.0,
+      "auto_classify_rate": 0.0,
+      "auto_classify_accuracy": NaN,
+      "defer_rate": 1.0,
+      "alpha": 0.11357142857142856,
+      "qhat": 1.0
+    },
+    {
+      "coverage": 1.0,
+      "mean_set_size": 2.0,
+      "auto_classify_rate": 0.0,
+      "auto_classify_accuracy": NaN,
+      "defer_rate": 1.0,
+      "alpha": 0.13428571428571429,
+      "qhat": 1.0
+    },
+    {
+      "coverage": 0.8345588235294118,
+      "mean_set_size": 1.0,
+      "auto_classify_rate": 1.0,
+      "auto_classify_accuracy": 0.8345588235294118,
+      "defer_rate": 0.0,
+      "alpha": 0.155,
+      "qhat": 0.9999999873534167
+    },
+    {
+      "coverage": 0.8345588235294118,
+      "mean_set_size": 1.0,
+      "auto_classify_rate": 1.0,
+      "auto_classify_accuracy": 0.8345588235294118,
+      "defer_rate": 0.0,
+      "alpha": 0.1757142857142857,
+      "qhat": 0.9999998656945053
+    },
+    {
+      "coverage": 0.8345588235294118,
+      "mean_set_size": 1.0,
+      "auto_classify_rate": 1.0,
+      "auto_classify_accuracy": 0.8345588235294118,
+      "defer_rate": 0.0,
+      "alpha": 0.19642857142857142,
+      "qhat": 0.9999995857281192
+    },
+    {
+      "coverage": 0.8345588235294118,
+      "mean_set_size": 1.0,
+      "auto_classify_rate": 1.0,
+      "auto_classify_accuracy": 0.8345588235294118,
+      "defer_rate": 0.0,
+      "alpha": 0.21714285714285714,
+      "qhat": 0.999997331967279
+    },
+    {
+      "coverage": 0.8345588235294118,
+      "mean_set_size": 1.0,
+      "auto_classify_rate": 1.0,
+      "auto_classify_accuracy": 0.8345588235294118,
+      "defer_rate": 0.0,
+      "alpha": 0.23785714285714285,
+      "qhat": 0.9999939803497
+    },
+    {
+      "coverage": 0.8345588235294118,
+      "mean_set_size": 1.0,
+      "auto_classify_rate": 1.0,
+      "auto_classify_accuracy": 0.8345588235294118,
+      "defer_rate": 0.0,
+      "alpha": 0.25857142857142856,
+      "qhat": 0.999949834706058
+    },
+    {
+      "coverage": 0.8345588235294118,
+      "mean_set_size": 1.0,
+      "auto_classify_rate": 1.0,
+      "auto_classify_accuracy": 0.8345588235294118,
+      "defer_rate": 0.0,
+      "alpha": 0.27928571428571425,
+      "qhat": 0.9999129628631636
+    },
+    {
+      "coverage": 0.8345588235294118,
+      "mean_set_size": 1.0,
+      "auto_classify_rate": 1.0,
+      "auto_classify_accuracy": 0.8345588235294118,
+      "defer_rate": 0.0,
+      "alpha": 0.3,
+      "qhat": 0.9998358362936415
+    }
+  ]
+}

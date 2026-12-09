@@ -1,0 +1,62 @@
+# Settings of the reported runs (version 2.0).
+# This file is a record for readers: the scripts take these values as command-line
+# defaults or arguments (see the slurm/*.sbatch files) and do not read this file.
+
+cohorts:
+  development: TCGA-UCEC        # 468 cases, one diagnostic slide per patient
+  external:    CPTAC-UCEC       # 95 cases, applied unchanged
+  second_task: TCGA-COAD/READ   # 543 cases, MSI-high vs other
+
+paths:
+  labels:     data/labels       # labels.csv, labels_cptac.csv, labels_crc.csv
+  manifests:  data/manifests    # GDC file identifiers of the slides used
+  features:   data/features     # features_cptac, features_crc for the other cohorts (not deposited)
+  results:    results
+
+tiling:
+  target_mpp: 0.5               # about 20x
+  patch_size: 256
+  tissue_threshold: 0.10        # minimum tissue fraction of a patch
+  max_patches:                  # evenly subsampled in scan order above the cap
+    tcga: 8000                  # 18 of 468 ResNet-50 feature files used a lower cap (results/patch_counts_resnet_note.json)
+    cptac: 4000
+    crc: 8000
+
+encoders:                       # frozen
+  resnet50: torchvision ResNet50_Weights.IMAGENET1K_V2   # 2048-d
+  phikon2:  owkin/phikon-v2                               # 1024-d
+  uni:      MahmoodLab/UNI                                # 1024-d
+
+mil:
+  aggregators: [abmil, transmil]
+  hidden: 512
+  dropout: 0.25
+  tasks: [subtype, msi, p53]
+  subtype_classes: [POLE, MMRd, p53abn, NSMP]
+  loss_weights: [1.0, 0.5, 0.5]   # subtype, MSI, TP53
+  class_weighting: none           # 'balanced' only for the sensitivity analysis
+
+training:
+  optimizer: AdamW
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  epochs: 40
+  early_stopping_patience: 8      # on validation balanced accuracy
+  cross_validation: {folds: 5, train: 3, early_stopping: 1, held_out: 1, seed: 0}
+  final_models:
+    split: [0.6, 0.2, 0.2]        # train / early stopping / calibration, stratified
+    seeds: {abmil: 0-19, transmil: 0-9}
+
+conformal:
+  scores: [aps, lac]              # APS deterministic, top-ranked class always included
+  mondrian: true                  # class-conditional APS
+  targets: [0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95]
+  primary_target: 0.90
+
+selective_risk:                   # selection with guaranteed risk
+  delta: 0.10
+  r_star: [0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50]
+
+resampling:
+  random_calibration_test_splits: 1000
+  bootstrap_resamples: 2000

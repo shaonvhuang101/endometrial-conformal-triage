@@ -1,0 +1,56 @@
+[
+  {
+    "comparison": "phikon2 - resnet50",
+    "cohort": "internal",
+    "delta_auroc": 0.0802,
+    "ci_lo": 0.0367,
+    "ci_hi": 0.1236,
+    "p_two_sided": 0.0,
+    "n": 468
+  },
+  {
+    "comparison": "uni - resnet50",
+    "cohort": "internal",
+    "delta_auroc": 0.0879,
+    "ci_lo": 0.048,
+    "ci_hi": 0.1248,
+    "p_two_sided": 0.0,
+    "n": 468
+  },
+  {
+    "comparison": "uni - phikon2",
+    "cohort": "internal",
+    "delta_auroc": 0.0077,
+    "ci_lo": -0.0238,
+    "ci_hi": 0.0387,
+    "p_two_sided": 0.657,
+    "n": 468
+  },
+  {
+    "comparison": "phikon2 - resnet50",
+    "cohort": "external",
+    "delta_auroc": 0.0555,
+    "ci_lo": -0.0362,
+    "ci_hi": 0.1397,
+    "p_two_sided": 0.228,
+    "n": 95
+  },
+  {
+    "comparison": "uni - resnet50",
+    "cohort": "external",
+    "delta_auroc": 0.0299,
+    "ci_lo": -0.0797,
+    "ci_hi": 0.138,
+    "p_two_sided": 0.586,
+    "n": 95
+  },
+  {
+    "comparison": "uni - phikon2",
+    "cohort": "external",
+    "delta_auroc": -0.0256,
+    "ci_lo": -0.1102,
+    "ci_hi": 0.0575,
+    "p_two_sided": 0.59,
+    "n": 95
+  }
+]

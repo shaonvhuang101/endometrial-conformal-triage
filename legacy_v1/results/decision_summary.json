@@ -1,0 +1,18 @@
+{
+  "resnet50_avoided_per100_acc85": 1.3,
+  "resnet50_usd_saved_per100_acc85": 769,
+  "resnet50_avoided_per100_acc90": 1.3,
+  "resnet50_usd_saved_per100_acc90": 769,
+  "phikon2_avoided_per100_acc85": 8.5,
+  "phikon2_usd_saved_per100_acc85": 5128,
+  "phikon2_avoided_per100_acc90": 0.9,
+  "phikon2_usd_saved_per100_acc90": 513,
+  "uni_avoided_per100_acc85": 9.8,
+  "uni_usd_saved_per100_acc85": 5897,
+  "uni_avoided_per100_acc90": 0.4,
+  "uni_usd_saved_per100_acc90": 256,
+  "_assumptions": {
+    "panel_cost_usd": 600,
+    "turnaround_days": 14
+  }
+}
