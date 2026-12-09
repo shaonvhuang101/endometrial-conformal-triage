@@ -1,0 +1,7 @@
+Encoder,Subtype loss,Macro AUROC (95% CI),Bal. acc.,ECE,Recall POLE,Recall MMRd,Recall p53abn,Recall NSMP
+ResNet-50,Unweighted (reported models),0.655 (0.619–0.693),0.415,0.22,0.04,0.51,0.68,0.43
+ResNet-50,Inverse-frequency weights,0.645 (0.610–0.681),0.350,0.19,0.13,0.32,0.73,0.22
+Phikon-v2,Unweighted (reported models),0.735 (0.698–0.770),0.491,0.24,0.15,0.47,0.77,0.57
+Phikon-v2,Inverse-frequency weights,0.733 (0.698–0.767),0.475,0.26,0.23,0.47,0.72,0.48
+UNI,Unweighted (reported models),0.743 (0.709–0.775),0.484,0.34,0.15,0.53,0.72,0.54
+UNI,Inverse-frequency weights,0.741 (0.707–0.773),0.481,0.30,0.17,0.51,0.69,0.55

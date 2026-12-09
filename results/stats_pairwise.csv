@@ -1,0 +1,4 @@
+comparison,cohort,delta_auroc,ci_lo,ci_hi,p_two_sided,n
+phikon2 - resnet50,internal,0.0802,0.0367,0.1236,0.0,468
+uni - resnet50,internal,0.0879,0.048,0.1248,0.0,468
+uni - phikon2,internal,0.0077,-0.0238,0.0387,0.657,468

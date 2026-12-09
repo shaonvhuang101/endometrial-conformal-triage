@@ -1,0 +1,7 @@
+Encoder,Score,Coverage (primary split),Set size,Single-label: correct/n,"Coverage, mean (central 95%)",Splits below target (%),Trivial threshold (%),Set size,Single-label (%),Accuracy of single-label
+ResNet-50,APS,234/234,4.00,0,0.999 (1.000–1.000),0.4,99.6,4.00,0.0,n/a
+ResNet-50,LAC,212/234,3.40,10/18,0.902 (0.842–0.949),42.9,0.0,3.32,9.2,0.578
+Phikon-v2,APS,216/234,2.94,2/2,0.912 (0.868–1.000),35.7,7.7,2.91,3.9,0.818
+Phikon-v2,LAC,217/234,2.97,26/29,0.902 (0.846–0.949),45.5,0.0,2.73,20.0,0.781
+UNI,APS,234/234,4.00,0,0.930 (0.855–1.000),41.6,36.8,3.32,0.9,0.929
+UNI,LAC,209/234,2.69,39/51,0.902 (0.842–0.949),42.5,0.0,2.71,21.2,0.753

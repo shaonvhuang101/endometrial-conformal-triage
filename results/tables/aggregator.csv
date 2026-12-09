@@ -1,0 +1,4 @@
+Encoder,"Internal, ABMIL","Internal, TransMIL",Final models,"CPTAC, ABMIL: mean (range)","CPTAC, TransMIL: mean (range)"
+ResNet-50,0.655,0.659,10,0.654 (0.612–0.709),0.671 (0.592–0.725)
+Phikon-v2,0.735,0.691,10,0.685 (0.643–0.725),0.627 (0.563–0.704)
+UNI,0.743,0.715,10,0.655 (0.578–0.691),0.640 (0.580–0.701)

@@ -1,0 +1,74 @@
+{
+ "tcga_resnet50": {
+  "n_files_labelled": 468,
+  "n_cases": 468,
+  "min": 664,
+  "median": 8000.0,
+  "max": 8000,
+  "frac_at_max": 0.8269230769230769,
+  "total": 3409600
+ },
+ "cptac_resnet50": {
+  "n_files_labelled": 95,
+  "n_cases": 95,
+  "min": 821,
+  "median": 3439.0,
+  "max": 4000,
+  "frac_at_max": 0.4105263157894737,
+  "total": 288702
+ },
+ "tcga_phikon2": {
+  "n_files_labelled": 468,
+  "n_cases": 468,
+  "min": 664,
+  "median": 8000.0,
+  "max": 8000,
+  "frac_at_max": 0.8632478632478633,
+  "total": 3493768
+ },
+ "cptac_phikon2": {
+  "n_files_labelled": 95,
+  "n_cases": 95,
+  "min": 821,
+  "median": 3439.0,
+  "max": 4000,
+  "frac_at_max": 0.4105263157894737,
+  "total": 288702
+ },
+ "tcga_uni": {
+  "n_files_labelled": 468,
+  "n_cases": 468,
+  "min": 664,
+  "median": 8000.0,
+  "max": 8000,
+  "frac_at_max": 0.8632478632478633,
+  "total": 3493768
+ },
+ "cptac_uni": {
+  "n_files_labelled": 95,
+  "n_cases": 95,
+  "min": 821,
+  "median": 3439.0,
+  "max": 4000,
+  "frac_at_max": 0.4105263157894737,
+  "total": 288702
+ },
+ "crc_resnet50": {
+  "n_files_labelled": 543,
+  "n_cases": 543,
+  "min": 177,
+  "median": 5038.0,
+  "max": 8000,
+  "frac_at_max": 0.39042357274401474,
+  "total": 2777528
+ },
+ "crc_phikon2": {
+  "n_files_labelled": 543,
+  "n_cases": 543,
+  "min": 177,
+  "median": 5038.0,
+  "max": 8000,
+  "frac_at_max": 0.39042357274401474,
+  "total": 2777528
+ }
+}

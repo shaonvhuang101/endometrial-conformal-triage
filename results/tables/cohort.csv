@@ -1,0 +1,8 @@
+Cohort / step,Patients,POLE,MMRd,p53abn,NSMP
+TCGA-UCEC: patients with a molecular subtype in cBioPortal (ucec_tcga_pan_can_atlas_2018),507,49,148,163,147
+TCGA-UCEC: patients with a diagnostic H&E slide in the GDC,505,–,–,–,–
+"Excluded: subtype available, no diagnostic slide",39,2,11,17,9
+"Excluded: diagnostic slide available, no subtype",37,–,–,–,–
+TCGA-UCEC development cohort (modelled),468,47,137,146,138
+CPTAC-UCEC: patients with a slide in the IDC (cptac_ucec),250,–,–,–,–
+CPTAC-UCEC external cohort (slide and genomic subtype in ucec_cptac_2020),95,7,25,20,43

@@ -1,0 +1,10 @@
+r*,"Primary split, ResNet-50","Primary split, Phikon-v2","Primary split, UNI","1,000 splits, ResNet-50","1,000 splits, Phikon-v2","1,000 splits, UNI"
+0.10,not certified,not certified,not certified,0.0 / 0.0 / n/a / 0.0,0.0 / 0.0 / n/a / 0.0,0.0 / 0.0 / n/a / 0.0
+0.15,not certified,not certified,not certified,0.0 / 0.0 / n/a / 0.0,0.0 / 0.0 / n/a / 0.0,0.0 / 0.0 / n/a / 0.0
+0.20,not certified,not certified,not certified,0.0 / 0.0 / n/a / 0.0,1.8 / 0.2 / 0.753 / 1.8,0.7 / 0.1 / 0.729 / 0.7
+0.25,not certified,not certified,not certified,0.0 / 0.0 / n/a / 0.0,11.1 / 1.5 / 0.766 / 2.1,2.6 / 0.4 / 0.714 / 1.9
+0.30,not certified,not certified,not certified,0.0 / 0.0 / n/a / 0.0,34.3 / 5.1 / 0.774 / 3.7,11.0 / 2.0 / 0.716 / 3.0
+0.35,not certified,not certified,not certified,0.0 / 0.0 / n/a / 0.0,62.3 / 12.5 / 0.743 / 4.0,34.6 / 9.3 / 0.697 / 3.5
+0.40,not certified,27/31 (87.1%); cal. 38/49,not certified,0.1 / 0.0 / 0.514 / 0.1,83.8 / 22.1 / 0.709 / 3.9,64.9 / 24.1 / 0.678 / 4.9
+0.45,not certified,45/59 (76.3%); cal. 55/81,73/106 (68.9%); cal. 77/117,7.8 / 2.1 / 0.530 / 6.0,98.8 / 40.5 / 0.647 / 5.2,97.3 / 55.1 / 0.635 / 4.4
+0.50,not certified,130/220 (59.1%); cal. 123/212,126/210 (60.0%); cal. 119/204,32.9 / 16.5 / 0.535 / 5.9,99.9 / 75.3 / 0.585 / 0.6,99.9 / 86.4 / 0.582 / 0.3

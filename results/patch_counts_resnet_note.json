@@ -1,0 +1,95 @@
+{
+ "n_modelled": 468,
+ "resnet_lower_cap": [
+  {
+   "case": "TCGA-2E-A9G8",
+   "resnet50": 2000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-4E-A92E",
+   "resnet50": 2000,
+   "phikon2_uni": 7668
+  },
+  {
+   "case": "TCGA-5B-A90C",
+   "resnet50": 2000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-5S-A9Q8",
+   "resnet50": 2000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0G1",
+   "resnet50": 2000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0G2",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0G5",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0G9",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0GA",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0GB",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0GE",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0GH",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0GI",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0GJ",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0GM",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0GN",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0GP",
+   "resnet50": 4000,
+   "phikon2_uni": 8000
+  },
+  {
+   "case": "TCGA-A5-A0GQ",
+   "resnet50": 1500,
+   "phikon2_uni": 8000
+  }
+ ]
+}

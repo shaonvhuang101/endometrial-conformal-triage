@@ -1,0 +1,4 @@
+Arm,Trainable blocks,Trainable backbone parameters,Split 0,Split 1,Split 2,Mean
+Frozen backbone (head only),0,0,0.626,0.587,0.545,0.586
+Last two transformer blocks trainable,2,"25,196,544",0.641,0.608,0.566,0.605
+All 24 transformer blocks trainable,24,"302,358,528",0.627,0.686,0.583,0.632
